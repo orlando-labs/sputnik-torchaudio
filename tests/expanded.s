@@ -97,7 +97,8 @@ def compare(actual, expected_packet, atol, rtol, label):
     # near zero. The wheel and Homebrew C++ builds use different CPU kernels.
     # Keep the componentwise oracle bound. Measured wheel/Homebrew differences
     # are <= 8 ulps of the reference norm for values and <= 113 for gradients;
-    # log/FFT backward amplifies cancellation. Float64 and other DSP stay exact.
+    # log/FFT backward amplifies cancellation. Float64 and other DSP retain
+    # their original oracle bounds.
     if expected_packet["dtype"] == "float32" and label.starts_with?("kaldi_") and expected_values.numel > 0:
       scale = expected_values.abs.reshape([-1]).to_a.reduce: Math.max($it1, $it2)
       ulps = if label.contains?("/grad") or label.contains?("/second") then 128 else 8
