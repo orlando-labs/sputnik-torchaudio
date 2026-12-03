@@ -1,0 +1,14 @@
+#!/bin/sh
+set -eu
+root=$(CDPATH= cd -- "$(dirname -- "$0")/.." && pwd)
+entry=${1:-tests/all.s}
+[ "$#" -eq 0 ] || shift
+mode=native
+case "${1:-}" in --run-vm) mode=vm; shift ;; --prepare-vm) mode=manifest; shift ;; --prepare-notebook) mode=notebook; shift ;; esac
+book=
+if [ "$mode" = notebook ] && [ "$#" -gt 0 ]; then book=$1; shift; fi
+[ "$#" -eq 0 ] || { echo 'usage: tools/build [entry.s] [--run-vm | --prepare-vm | --prepare-notebook [book]]' >&2; exit 2; }
+prefix=${LIBTORCH_PREFIX:-/opt/homebrew/opt/pytorch}
+exec cmake "-DROOT=$root" "-DENTRY=$entry" "-DMODE=$mode" \
+  "-DTORCH_ROOT=${TORCH_ROOT:-$root/../torch}" "-DTORCH_PREFIX=$prefix" \
+  "-DSPUTNIK_ROOT=${SPUTNIK_ROOT:-$root/../sputnik-lang}" "-DCSV_ROOT=${CSV_ROOT:-$root/../csv}" "-DNOTEBOOK_PROJECT=$book" -P "$root/cmake/Build.cmake"

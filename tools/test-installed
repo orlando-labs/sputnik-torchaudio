@@ -1,0 +1,8 @@
+#!/bin/sh
+set -eu
+root=$(CDPATH= cd -- "$(dirname -- "$0")/.." && pwd)
+entry=${1:-tests/all.s}
+mode=${2:-vm}
+exec cmake "-DROOT=$root" "-DENTRY=$entry" "-DMODE=$mode" \
+  "-DSPUTNIK_ROOT=${SPUTNIK_ROOT:-$root/../sputnik-lang}" \
+  "-DTORCH_ROOT=${TORCH_ROOT:-$root/../torch}" -P "$root/cmake/TestInstalled.cmake"

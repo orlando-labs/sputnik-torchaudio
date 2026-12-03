@@ -1,0 +1,13 @@
+#!/bin/sh
+set -eu
+root=$(CDPATH= cd -- "$(dirname -- "$0")/.." && pwd)
+cd "$root"
+export OMP_NUM_THREADS=${OMP_NUM_THREADS:-1}
+export PYTORCH_ENABLE_MPS_FALLBACK=0
+./tools/build bench/audio.s
+./build/bin/torchaudio.benchmark
+if command -v afconvert >/dev/null 2>&1; then
+  afconvert -f m4af -d aac build/benchmark.wav build/benchmark.m4a
+  afconvert -f flac -d flac build/benchmark.wav build/benchmark.flac
+  ./build/native/audio_bench build/benchmark.wav build/benchmark.m4a build/benchmark.flac
+fi

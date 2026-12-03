@@ -1,0 +1,8 @@
+build/
+.sputnik/
+*.dSYM/
+__pycache__/
+*.pyc
+.DS_Store
+examples/*.sputnikbook/resources/
+examples/*.sputnikbook/.isputnik-project.lock

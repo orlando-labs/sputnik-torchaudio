@@ -1,0 +1,37 @@
+{
+  "format": "sputnik-notebook",
+  "version": 3,
+  "title": "Audio datasets",
+  "active_sheet": "main",
+  "sheets": [
+    {
+      "id": "main",
+      "title": "Datasets",
+      "cells": [
+        {
+          "id": "1",
+          "kind": "text",
+          "source": "Аудиодатасеты\nСначала установите torchaudio 0.1.0 через панель зависимостей Sputnik и разрешите native-код листу. Запустите код, чтобы скачать небольшой YESNO в resources/datasets этой книги. Повторный запуск использует готовую копию. Декодирование происходит при обращении к элементу.",
+          "mode": "manual"
+        },
+        {
+          "id": "2",
+          "kind": "code",
+          "source": "from torchaudio.datasets import resources\n\ncorpora = resources()\nyesno = corpora.fetch!(\"YESNO\")\nsample = yesno[0]\nwaveform = sample[0]\nsample_rate = sample[1]\nlabels = sample[2]\nprint \"#{yesno.count} recordings, #{sample_rate} Hz, labels=#{labels}\"\n(waveform.shape, sample_rate, labels)",
+          "mode": "manual"
+        },
+        {
+          "id": "3",
+          "kind": "text",
+          "source": "Работа без сети\ncorpora.open(\"YESNO\") открывает сохранённый набор. Для локального CommonVoice используйте corpora.import!(\"COMMONVOICE\", source: \"/path/to/corpus\", tsv: \"train.tsv\"). Разные параметры наборов хранятся отдельно. Папку resources можно переносить вместе с книгой.",
+          "mode": "manual"
+        }
+      ]
+    }
+  ],
+  "modules": [],
+  "auto_imports": [],
+  "inputs": [],
+  "boards": [],
+  "dependencies": []
+}

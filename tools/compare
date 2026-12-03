@@ -1,0 +1,6 @@
+#!/bin/sh
+set -eu
+root=$(CDPATH= cd -- "$(dirname -- "$0")/.." && pwd)
+reference_python=${TORCHAUDIO_BENCH_PYTHON:-"$root/build/python-benchmark/bin/python"}
+[ -x "$reference_python" ] || { echo 'Prepare the external Python environment described in bench/README.md, or set TORCHAUDIO_BENCH_PYTHON.' >&2; exit 2; }
+exec "$reference_python" "$root/bench/compare.py" "$@"

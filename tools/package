@@ -1,0 +1,8 @@
+#!/bin/sh
+set -eu
+root=$(CDPATH= cd -- "$(dirname -- "$0")/.." && pwd)
+exec cmake "-DROOT=$root" "-DTORCH_ROOT=${TORCH_ROOT:-$root/../torch}" \
+  "-DSPUTNIK_ROOT=${SPUTNIK_ROOT:-$root/../sputnik-lang}" \
+  "-DTORCH_PREFIX=${LIBTORCH_PREFIX:-/opt/homebrew/opt/pytorch}" \
+  "-DTORCH_STAGE=${TORCH_STAGE:-$root/../torch/build/release-0110/stage}" \
+  "-DOUTPUT=${OUTPUT:-$root/build/release-010}" -P "$root/cmake/Package.cmake"

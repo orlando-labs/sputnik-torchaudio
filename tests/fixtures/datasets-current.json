@@ -1,0 +1,905 @@
+{
+  "YESNO": {
+    "count": 2,
+    "sample": [
+      {
+        "shape": [
+          1,
+          8
+        ],
+        "values": [
+          -1.0,
+          -0.5,
+          0.0,
+          0.25,
+          0.5,
+          0.75,
+          0.0,
+          -0.25
+        ]
+      },
+      8000,
+      [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ]
+    ]
+  },
+  "LJSPEECH": {
+    "count": 1,
+    "sample": [
+      {
+        "shape": [
+          1,
+          8
+        ],
+        "values": [
+          -1.0,
+          -0.5,
+          0.0,
+          0.25,
+          0.5,
+          0.75,
+          0.0,
+          -0.25
+        ]
+      },
+      22050,
+      "\"Raw text\"",
+      "Normal text"
+    ]
+  },
+  "COMMONVOICE": {
+    "count": 1,
+    "sample": [
+      {
+        "shape": [
+          1,
+          8
+        ],
+        "values": [
+          -1.0,
+          -0.5,
+          0.0,
+          0.25,
+          0.5,
+          0.75,
+          0.0,
+          -0.25
+        ]
+      },
+      16000,
+      {
+        "client_id": "client",
+        "path": "clip.wav",
+        "sentence": "hello\tworld",
+        "up_votes": "2"
+      }
+    ]
+  },
+  "FluentSpeechCommands": {
+    "count": 1,
+    "sample": [
+      {
+        "shape": [
+          1,
+          8
+        ],
+        "values": [
+          -1.0,
+          -0.5,
+          0.0,
+          0.25,
+          0.5,
+          0.75,
+          0.0,
+          -0.25
+        ]
+      },
+      16000,
+      "f1",
+      "s1",
+      "turn on lights",
+      "activate",
+      "lights",
+      "kitchen"
+    ],
+    "metadata": [
+      "wavs/speakers/s1/f1.wav",
+      16000,
+      "f1",
+      "s1",
+      "turn on lights",
+      "activate",
+      "lights",
+      "kitchen"
+    ]
+  },
+  "LIBRISPEECH": {
+    "count": 1,
+    "sample": [
+      {
+        "shape": [
+          1,
+          8
+        ],
+        "values": [
+          -1.0,
+          -0.5,
+          0.0,
+          0.25,
+          0.5,
+          0.75,
+          0.0,
+          -0.25
+        ]
+      },
+      16000,
+      "HELLO WORLD HELLO",
+      1,
+      2,
+      1
+    ],
+    "metadata": [
+      "train-clean-100/1/2/1-2-0001.flac",
+      16000,
+      "HELLO WORLD HELLO",
+      1,
+      2,
+      1
+    ]
+  },
+  "LibriSpeechBiasing": {
+    "count": 1,
+    "sample": [
+      {
+        "shape": [
+          1,
+          8
+        ],
+        "values": [
+          -1.0,
+          -0.5,
+          0.0,
+          0.25,
+          0.5,
+          0.75,
+          0.0,
+          -0.25
+        ]
+      },
+      16000,
+      "HELLO WORLD HELLO",
+      1,
+      2,
+      1,
+      [
+        "HELLO",
+        "WORLD"
+      ]
+    ],
+    "metadata": [
+      "train-clean-100/1/2/1-2-0001.flac",
+      16000,
+      "HELLO WORLD HELLO",
+      1,
+      2,
+      1,
+      [
+        "HELLO",
+        "WORLD"
+      ]
+    ]
+  },
+  "LIBRITTS": {
+    "count": 1,
+    "sample": [
+      {
+        "shape": [
+          1,
+          8
+        ],
+        "values": [
+          -1.0,
+          -0.5,
+          0.0,
+          0.25,
+          0.5,
+          0.75,
+          0.0,
+          -0.25
+        ]
+      },
+      24000,
+      "Raw text\n",
+      "Normal text\n",
+      1,
+      2,
+      "1_2_000001_000001"
+    ]
+  },
+  "LibriLightLimited": {
+    "count": 1,
+    "sample": [
+      {
+        "shape": [
+          1,
+          8
+        ],
+        "values": [
+          -1.0,
+          -0.5,
+          0.0,
+          0.25,
+          0.5,
+          0.75,
+          0.0,
+          -0.25
+        ]
+      },
+      16000,
+      "HELLO WORLD",
+      1,
+      2,
+      1
+    ]
+  },
+  "LibriLightLimited.10h": {
+    "count": 2,
+    "sample": [
+      {
+        "shape": [
+          1,
+          8
+        ],
+        "values": [
+          -1.0,
+          -0.5,
+          0.0,
+          0.25,
+          0.5,
+          0.75,
+          0.0,
+          -0.25
+        ]
+      },
+      16000,
+      "HELLO WORLD",
+      1,
+      2,
+      1
+    ]
+  },
+  "LibriMix": {
+    "count": 1,
+    "sample": [
+      8000,
+      {
+        "shape": [
+          1,
+          8
+        ],
+        "values": [
+          -1.0,
+          -0.5,
+          0.0,
+          0.25,
+          0.5,
+          0.75,
+          0.0,
+          -0.25
+        ]
+      },
+      [
+        {
+          "shape": [
+            1,
+            8
+          ],
+          "values": [
+            -1.0,
+            -0.5,
+            0.0,
+            0.25,
+            0.5,
+            0.75,
+            0.0,
+            -0.25
+          ]
+        },
+        {
+          "shape": [
+            1,
+            8
+          ],
+          "values": [
+            -1.0,
+            -0.5,
+            0.0,
+            0.25,
+            0.5,
+            0.75,
+            0.0,
+            -0.25
+          ]
+        }
+      ]
+    ],
+    "metadata": [
+      8000,
+      "wav8k/min/train-360/mix_clean/a.wav",
+      [
+        "wav8k/min/train-360/s1/a.wav",
+        "wav8k/min/train-360/s2/a.wav"
+      ]
+    ]
+  },
+  "SPEECHCOMMANDS": {
+    "count": 2,
+    "sample": [
+      {
+        "shape": [
+          1,
+          8
+        ],
+        "values": [
+          -1.0,
+          -0.5,
+          0.0,
+          0.25,
+          0.5,
+          0.75,
+          0.0,
+          -0.25
+        ]
+      },
+      16000,
+      "no",
+      "b",
+      1
+    ],
+    "metadata": [
+      "speech_commands_v0.02/no/b_nohash_1.wav",
+      16000,
+      "no",
+      "b",
+      1
+    ]
+  },
+  "SPEECHCOMMANDS.training": {
+    "count": 1,
+    "sample": [
+      {
+        "shape": [
+          1,
+          8
+        ],
+        "values": [
+          -1.0,
+          -0.5,
+          0.0,
+          0.25,
+          0.5,
+          0.75,
+          0.0,
+          -0.25
+        ]
+      },
+      16000,
+      "no",
+      "b",
+      1
+    ],
+    "metadata": [
+      "speech_commands_v0.02/no/b_nohash_1.wav",
+      16000,
+      "no",
+      "b",
+      1
+    ]
+  },
+  "SPEECHCOMMANDS.validation": {
+    "count": 1,
+    "sample": [
+      {
+        "shape": [
+          1,
+          8
+        ],
+        "values": [
+          -1.0,
+          -0.5,
+          0.0,
+          0.25,
+          0.5,
+          0.75,
+          0.0,
+          -0.25
+        ]
+      },
+      16000,
+      "yes",
+      "a",
+      0
+    ],
+    "metadata": [
+      "speech_commands_v0.02/yes/a_nohash_0.wav",
+      16000,
+      "yes",
+      "a",
+      0
+    ]
+  },
+  "VCTK_092": {
+    "count": 1,
+    "sample": [
+      {
+        "shape": [
+          1,
+          8
+        ],
+        "values": [
+          -1.0,
+          -0.5,
+          0.0,
+          0.25,
+          0.5,
+          0.75,
+          0.0,
+          -0.25
+        ]
+      },
+      48000,
+      "Hello VCTK\n",
+      "p225",
+      "001"
+    ]
+  },
+  "DR_VCTK": {
+    "count": 1,
+    "sample": [
+      {
+        "shape": [
+          1,
+          8
+        ],
+        "values": [
+          -1.0,
+          -0.5,
+          0.0,
+          0.25,
+          0.5,
+          0.75,
+          0.0,
+          -0.25
+        ]
+      },
+      16000,
+      {
+        "shape": [
+          1,
+          8
+        ],
+        "values": [
+          -1.0,
+          -0.5,
+          0.0,
+          0.25,
+          0.5,
+          0.75,
+          0.0,
+          -0.25
+        ]
+      },
+      16000,
+      "p225",
+      "001",
+      "phone",
+      2
+    ]
+  },
+  "QUESST14": {
+    "count": 1,
+    "sample": [
+      {
+        "shape": [
+          1,
+          8
+        ],
+        "values": [
+          -1.0,
+          -0.5,
+          0.0,
+          0.25,
+          0.5,
+          0.75,
+          0.0,
+          -0.25
+        ]
+      },
+      8000,
+      "a"
+    ],
+    "metadata": [
+      "Audio/a.wav",
+      8000,
+      "a"
+    ]
+  },
+  "QUESST14.all": {
+    "count": 2,
+    "sample": [
+      {
+        "shape": [
+          1,
+          8
+        ],
+        "values": [
+          -1.0,
+          -0.5,
+          0.0,
+          0.25,
+          0.5,
+          0.75,
+          0.0,
+          -0.25
+        ]
+      },
+      8000,
+      "a"
+    ],
+    "metadata": [
+      "Audio/a.wav",
+      8000,
+      "a"
+    ]
+  },
+  "IEMOCAP": {
+    "count": 1,
+    "sample": [
+      {
+        "shape": [
+          1,
+          8
+        ],
+        "values": [
+          -1.0,
+          -0.5,
+          0.0,
+          0.25,
+          0.5,
+          0.75,
+          0.0,
+          -0.25
+        ]
+      },
+      16000,
+      "Ses01F_impro01_F000",
+      "hap",
+      "Ses01F"
+    ],
+    "metadata": [
+      "Session1/sentences/wav/Ses01F_impro01/Ses01F_impro01_F000.wav",
+      16000,
+      "Ses01F_impro01_F000",
+      "hap",
+      "Ses01F"
+    ]
+  },
+  "Snips": {
+    "count": 1,
+    "sample": [
+      {
+        "shape": [
+          1,
+          8
+        ],
+        "values": [
+          -1.0,
+          -0.5,
+          0.0,
+          0.25,
+          0.5,
+          0.75,
+          0.0,
+          -0.25
+        ]
+      },
+      16000,
+      "Amy-train-0",
+      "play music",
+      "O O",
+      "PlayMusic"
+    ],
+    "metadata": [
+      "train/Amy-train-0.wav",
+      16000,
+      "Amy-train-0",
+      "play music",
+      "O O",
+      "PlayMusic"
+    ]
+  },
+  "GTZAN": {
+    "count": 2,
+    "sample": [
+      {
+        "shape": [
+          1,
+          8
+        ],
+        "values": [
+          -1.0,
+          -0.5,
+          0.0,
+          0.25,
+          0.5,
+          0.75,
+          0.0,
+          -0.25
+        ]
+      },
+      22050,
+      "blues"
+    ]
+  },
+  "GTZAN.validation": {
+    "count": 197,
+    "sample": [
+      {
+        "shape": [
+          1,
+          8
+        ],
+        "values": [
+          -1.0,
+          -0.5,
+          0.0,
+          0.25,
+          0.5,
+          0.75,
+          0.0,
+          -0.25
+        ]
+      },
+      22050,
+      "blues"
+    ]
+  },
+  "CMUARCTIC": {
+    "count": 1,
+    "sample": [
+      {
+        "shape": [
+          1,
+          8
+        ],
+        "values": [
+          -1.0,
+          -0.5,
+          0.0,
+          0.25,
+          0.5,
+          0.75,
+          0.0,
+          -0.25
+        ]
+      },
+      16000,
+      "Hello Arctic",
+      "a0001"
+    ]
+  },
+  "CMUDict": {
+    "count": 2,
+    "sample": [
+      "HELLO",
+      [
+        "HH",
+        "AH0",
+        "L",
+        "OW1"
+      ]
+    ]
+  },
+  "CMUDict.punctuation": {
+    "count": 4,
+    "sample": [
+      "HELLO",
+      [
+        "HH",
+        "AH0",
+        "L",
+        "OW1"
+      ]
+    ]
+  },
+  "MUSDB_HQ": {
+    "count": 1,
+    "sample": [
+      {
+        "shape": [
+          4,
+          2,
+          8
+        ],
+        "values": [
+          -1.0,
+          -0.5,
+          0.0,
+          0.25,
+          0.5,
+          0.75,
+          0.0,
+          -0.25,
+          -1.0,
+          -0.5,
+          0.0,
+          0.25,
+          0.5,
+          0.75,
+          0.0,
+          -0.25,
+          -1.0,
+          -0.5,
+          0.0,
+          0.25,
+          0.5,
+          0.75,
+          0.0,
+          -0.25,
+          -1.0,
+          -0.5,
+          0.0,
+          0.25,
+          0.5,
+          0.75,
+          0.0,
+          -0.25,
+          -1.0,
+          -0.5,
+          0.0,
+          0.25,
+          0.5,
+          0.75,
+          0.0,
+          -0.25,
+          -1.0,
+          -0.5,
+          0.0,
+          0.25,
+          0.5,
+          0.75,
+          0.0,
+          -0.25,
+          -1.0,
+          -0.5,
+          0.0,
+          0.25,
+          0.5,
+          0.75,
+          0.0,
+          -0.25,
+          -1.0,
+          -0.5,
+          0.0,
+          0.25,
+          0.5,
+          0.75,
+          0.0,
+          -0.25
+        ]
+      },
+      44100,
+      8,
+      "Test Song"
+    ]
+  },
+  "TEDLIUM": {
+    "count": 1,
+    "sample": [
+      {
+        "shape": [
+          1,
+          4
+        ],
+        "values": [
+          0.0,
+          0.25,
+          0.5,
+          0.75
+        ]
+      },
+      16000,
+      "hello ted\n",
+      "talk",
+      "speaker",
+      "<o,f0,male>"
+    ]
+  },
+  "VoxCeleb1Identification": {
+    "count": 2,
+    "sample": [
+      {
+        "shape": [
+          1,
+          8
+        ],
+        "values": [
+          -1.0,
+          -0.5,
+          0.0,
+          0.25,
+          0.5,
+          0.75,
+          0.0,
+          -0.25
+        ]
+      },
+      16000,
+      1,
+      "id10001-youtube-00001"
+    ],
+    "metadata": [
+      "id10001/youtube/00001.wav",
+      16000,
+      1,
+      "id10001-youtube-00001"
+    ]
+  },
+  "VoxCeleb1Verification": {
+    "count": 1,
+    "sample": [
+      {
+        "shape": [
+          1,
+          8
+        ],
+        "values": [
+          -1.0,
+          -0.5,
+          0.0,
+          0.25,
+          0.5,
+          0.75,
+          0.0,
+          -0.25
+        ]
+      },
+      {
+        "shape": [
+          1,
+          8
+        ],
+        "values": [
+          -1.0,
+          -0.5,
+          0.0,
+          0.25,
+          0.5,
+          0.75,
+          0.0,
+          -0.25
+        ]
+      },
+      16000,
+      0,
+      "id10001-youtube-00001",
+      "id10002-youtube-00002"
+    ],
+    "metadata": [
+      "id10001/youtube/00001.wav",
+      "id10002/youtube/00002.wav",
+      16000,
+      0,
+      "id10001-youtube-00001",
+      "id10002-youtube-00002"
+    ]
+  }
+}

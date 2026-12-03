@@ -1,0 +1,21 @@
+#!/bin/sh
+set -eu
+root=$(CDPATH= cd -- "$(dirname -- "$0")/.." && pwd)
+cd "$root"
+export PYTORCH_ENABLE_MPS_FALLBACK=0
+./tools/build tests/current.s --run-vm
+./build/native/audio_test
+if command -v afconvert >/dev/null 2>&1; then
+  afconvert -f m4af -d aac build/fixtures/pcm16.wav build/fixtures/audio.m4a
+  afconvert -f flac -d flac build/fixtures/pcm16.wav build/fixtures/audio.flac
+  ./build/native/audio_test build/fixtures/audio.m4a build/fixtures/audio.flac
+fi
+./tools/build tests/current.s
+PATH=/nonexistent ./build/bin/torchaudio.current_tests
+./tools/build tests/datasets.s --run-vm
+./tools/build tests/datasets.s
+PATH=/nonexistent ./build/bin/torchaudio.datasets_test
+./tools/build tests/dataset_http.s --prepare-vm
+"${SPUTNIK_ROOT:-$root/../sputnik-lang}/build/sputnik" run build/torchaudio.dataset_http_test.build.json \
+  --grant ffi --grant fs.read --grant fs.write --grant fs.metadata --grant random.secure \
+  --grant 'net.listen=127.0.0.1:0' --grant net.connect
